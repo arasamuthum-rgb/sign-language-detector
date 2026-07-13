@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Saved transcripts from app.py
+Frontend/transcripts/
+
+# Large raw dataset (see README - keep this out of git history)
+Backend/Sign Numbers.zip
